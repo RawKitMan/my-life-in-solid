@@ -1,7 +1,7 @@
 {
-  "name": "vite-template-solid",
+  "name": "my-life-in-solid",
   "version": "0.0.0",
-  "description": "",
+  "description": "Practice app to improve on my skills/keep sharp.",
   "type": "module",
   "scripts": {
     "start": "vite",
@@ -22,6 +22,8 @@
     "vitest": "^4.0.0"
   },
   "dependencies": {
-    "solid-js": "^1.9.5"
+    "@solidjs/router": "^0.15.4",
+    "solid-js": "^1.9.5",
+    "tailwindcss": "^4.1.18"
   }
 }
